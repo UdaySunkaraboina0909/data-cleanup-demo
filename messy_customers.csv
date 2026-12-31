@@ -1,0 +1,336 @@
+Customer Name,E-mail,Phone No,City,Order Date,Amount
+  Priya smith,PRIYA.SMITH10@EXAMPLE.COM,91-9512886899,HYDERABAD,28-3-2025,39622.43
+  Ravi Khan,Ravi.Khan29 @ example.com,9954013812,Mumbai,22-3-2025,"Rs. 71,930.69"
+li Iyer,LI.IYER15@EXAMPLE.COM,91-9613094053,New Delhi,24/11/2024,10050.80
+Carlos   Khan,Carlos.Khan5 @ example.com,91-9711813236,Mumbai,2024-02-12,"Rs. 87,720.06"
+  MEERA Khan, MEERA.Khan20@example.com ,+91 9045539717,New Delhi,2025-09-23,33941.11
+MEERA   Iyer,MEERA.IYER17@EXAMPLE.COM,9877913788,Mumbai,27-9-2025,"60,483"
+  Carlos Brown, Carlos.Brown5@example.com ,09208515268, mumbai,02/08/2026, 13119.74 
+  MEERA Brown,MEERA.Brown36 @ example.com,91-9147139640,Mumbai,23/08/2024,"Rs. 11,413.80"
+Sana Khan,Sana.Khan12 @ example.com,09972391104, mumbai,10-5-2024,"Rs. 87,892.72"
+  li Iyer,li.Iyer25@example.com,9116481316,Mumbai,09.08.2025,80714.75
+MEERA   Iyer,MEERA.Iyer18@example.com,+91 9849736818,HYDERABAD,02/09/2025,44295.43
+li   Brown,li.Brown22 @ example.com,91-9587169089,New Delhi,10.06.2024,"37,721"
+Carlos   Diaz,CARLOS.DIAZ6@EXAMPLE.COM,9801772458, mumbai,15-5-2026,"Rs. 61,723.65"
+Priya   Iyer,PRIYA.IYER21@EXAMPLE.COM,9531883911,Hyderabad,2025-06-20,"Rs. 15,668.96"
+li Rao, li.Rao1@example.com ,91-9452221688,pune,8-2-2025,"26,968"
+Tom   Brown,Tom.Brown36 @ example.com,+91 9750721302,Pune,13.10.2024,"Rs. 21,730.88"
+Sana Khan,Sana.Khan31 @ example.com,+91 9638008,HYDERABAD,2024-02-18,857.56
+Tom Iyer, Tom.Iyer29@example.com ,91-9457623487,Delhi,10/06/2025,"Rs. 12,799.30"
+  Ravi Iyer, Ravi.Iyer25@example.com ,9051699389,HYDERABAD,4-12-2026,"Rs. 73,354.83"
+li   Ali,li.Ali35 @ example.com,91-9175181699,hyderabad ,25-1-2024,"19,351"
+  Tom Wei,Tom.Wei34@example.com,9226510444, mumbai,21/03/2026, 77889.96 
+john Wei,john.Wei7@example.com,91-9989848363,Delhi,15/02/2026,"Rs. 86,318.13"
+Tom Wei,Tom.Wei9@example.com,9180677268, mumbai,06/12/2024,"Rs. 51,067.62"
+Sana Rao, Sana.Rao30@example.com ,91-9050864891,New Delhi,09.05.2024,"8,077"
+Sana   Rao,Sana.Rao37@example.com,09243148530,HYDERABAD,17-4-2025,"Rs. 4,233.86"
+  Priya Iyer, Priya.Iyer8@example.com ,+91 9602713221,Delhi,2026-01-28,"22,714"
+Sana Khan,SANA.KHAN2@EXAMPLE.COM,09274456300,Mumbai,4-12-2026,51065.87
+Sana smith,Sana.smith21 @ example.com,91-9196378434,Pune,2026-10-07,51623.10
+Sana Brown,Sana.Brown5 @ example.com,09542198488,Delhi,27/09/2025,"57,640"
+john   Iyer,john.Iyer4 @ example.com,+91 9962541057,Delhi,22/08/2025,"44,897"
+  Priya Diaz, Priya.Diaz36@example.com ,9423555157,Hyderabad,8-7-2026,"Rs. 7,768.98"
+john Ali,john.Ali13 @ example.com,9500267917,hyderabad ,16-8-2026, 74295.35 
+  asha Rao,ASHA.RAO25@EXAMPLE.COM,91-9974835875,New Delhi,21.04.2024,22373.96
+Sana Rao,Sana.Rao0@example.com,9037849278, mumbai,15/04/2026, 37298.34 
+Tom   SHARMA,TOM.SHARMA32@EXAMPLE.COM,9914019135,HYDERABAD,22/11/2024,"Rs. 2,864.54"
+  li Iyer,li.Iyer6@example.com,91-9026039957,pune,24.12.2026, 39368.90 
+asha   Khan, asha.Khan20@example.com ,9407090453, mumbai,7-8-2026,"2,682"
+john   Nair, john.Nair35@example.com ,9232259794,HYDERABAD,2024-08-18,"Rs. 32,727.47"
+Fatima   smith,FATIMA.SMITH32@EXAMPLE.COM,9371848954,Mumbai,25/04/2024,"Rs. 45,292.99"
+Carlos Brown, Carlos.Brown1@example.com ,9065868038,HYDERABAD,26/08/2026,15991.18
+,,,,,
+Priya Nair,PRIYA.NAIR33@EXAMPLE.COM,9307161101, mumbai,22.03.2026,81911.73
+Tom Iyer,TOM.IYER11@EXAMPLE.COM,09903754727,Mumbai,20-5-2025, 57250.27 
+  li Ali, li.Ali22@example.com ,+91 9543990527,Pune,03.04.2025,"72,731"
+Carlos Diaz,Carlos.Diaz11 @ example.com,9189799288,Mumbai,28.11.2025,88850.85
+  Sana Iyer,Sana.Iyer18example.com,+91 9450705976,Hyderabad,25/05/2024,21538.96
+Fatima   smith,Fatima.smith4@example.com,91-9479508266,Mumbai,2024-10-25,58327.93
+  Sana Diaz,SANA.DIAZ11@EXAMPLE.COM,+91 9156078613,Hyderabad,17.11.2024, 41721.31 
+Priya   Nair,PRIYA.NAIR26@EXAMPLE.COM,+91 9687182953,Delhi,13-10-2026, 40860.69 
+  asha Rao,asha.Rao33@example.com,9446090138,Mumbai,6-9-2024,"43,664"
+john   Nair,john.Nair27@example.com,91-9928168731,Hyderabad,2024-12-04,"40,039"
+  Priya smith,PRIYA.SMITH38@EXAMPLE.COM,9597247750, mumbai,22/12/2025,"Rs. 76,750.02"
+  li Wei,LI.WEI4@EXAMPLE.COM,9981771,New Delhi,22.02.2025,"Rs. 3,542.53"
+  MEERA SHARMA,MEERA.SHARMA19 @ example.com,9717818009,New Delhi,03/03/2025,"Rs. 22,281.69"
+Sana   Brown,Sana.Brown23 @ example.com,91-9182643279,HYDERABAD,2026-04-23,11731.89
+MEERA   smith,MEERA.smith9@example.com,91-9526614047,Delhi,04.12.2025, 66725.14 
+  Sana Brown,Sana.Brown10 @ example.com,9746186307,Hyderabad,2026-09-23,32542.23
+Sana   Rao,Sana.Rao14 @ example.com,9120938486,New Delhi,24-12-2025,"69,265"
+asha Brown,asha.Brown28 @ example.com,09160701253,New Delhi,17/05/2025,"29,247"
+john Nair,john.Nair11 @ example.com,9371166768,HYDERABAD,2024-02-17,"Rs. 68,993.22"
+  asha Diaz,asha.Diaz25@example.com,91-9733829844,Hyderabad,19.07.2024,"17,335"
+MEERA   smith, MEERA.smith20@example.com ,+91 9097960702,New Delhi,2026-01-16,"45,606"
+Sana   Iyer,Sana.Iyer20 @ example.com,91-9164494351,Hyderabad,2025-06-14,4651.23
+li Wei,LI.WEI9@EXAMPLE.COM,+91 9259912512,Delhi,06/05/2025,"80,764"
+Tom SHARMA,TOM.SHARMA12@EXAMPLE.COM,91-9845468090,Mumbai,5-5-2025,54601.44
+  Priya Iyer, Priya.Iyer0@example.com ,09778932879,Delhi,2026-12-18,53670.20
+Sana   Diaz,Sana.Diaz36 @ example.com,09858573623, mumbai,26-6-2024,"Rs. 61,093.42"
+MEERA   Ali,MEERA.Ali19@example.com,+91 9360833587, mumbai,2026-01-19,408.23
+Sana   Nair,Sana.Nair31 @ example.com,91-9713058215,New Delhi,2026-11-09, 32888.99 
+  Tom Wei, Tom.Wei39@example.com ,91-9275717607,New Delhi,6-6-2024, 75169.91 
+  Sana Rao,Sana.Rao7 @ example.com,09341910835,Mumbai,25/01/2024, 88786.31 
+  Fatima Diaz,FATIMA.DIAZ31@EXAMPLE.COM,+91 9199171823, mumbai,25/12/2025, 44682.77 
+MEERA   Ali,MEERA.ALI32@EXAMPLE.COM,+91 9003621025,New Delhi,2024-08-07, 18209.61 
+li Brown, li.Brown3@example.com ,09369262524,HYDERABAD,02/03/2026,Rs. 322.61
+  Tom Khan,Tom.Khan7@example.com,91-9698908087,Pune,2026-03-11, 29666.84 
+asha   Ali,asha.Ali4@example.com,09933113274,Pune,27/12/2024,"Rs. 56,100.60"
+Ravi   Iyer,Ravi.Iyer15 @ example.com,09384631586,Delhi,03/02/2026,"Rs. 11,316.88"
+MEERA Ali, MEERA.Ali3@example.com ,09384984434, mumbai,18/10/2024,"71,755"
+Fatima Ali,FATIMA.ALI7@EXAMPLE.COM,09757611291,HYDERABAD,13/01/2025,9218.81
+Priya   Iyer,Priya.Iyer29 @ example.com,09948516549,HYDERABAD,05/04/2026,75624.57
+Sana Wei,SANA.WEI36@EXAMPLE.COM,09359634704,Hyderabad,09/04/2025,"66,070"
+  MEERA Ali,MEERA.ALI2EXAMPLE.COM,09142038568,Pune,2025-02-01,"Rs. 58,290.12"
+Tom Rao, Tom.Rao32@example.com ,9715265926,hyderabad ,25/07/2025,"Rs. 17,289.43"
+Fatima Nair,FATIMA.NAIR9@EXAMPLE.COM,+91 9623948092, mumbai,19-12-2025,84780.25
+Priya Nair, Priya.Nair18@example.com ,9123413423,Mumbai,17-2-2026,"Rs. 87,946.67"
+  asha Nair, asha.Nair28@example.com ,91-9843893111,hyderabad ,3-7-2026,"56,772"
+Sana Khan,SANA.KHAN2@EXAMPLE.COM,09274456300,Mumbai,4-12-2026,51065.87
+Ravi Ali,Ravi.Ali6@example.com,91-9741409687,HYDERABAD,2024-05-22,17567.04
+asha smith, asha.smith23@example.com ,9507438, mumbai,2025-01-01,"37,599"
+Ravi   Nair,Ravi.Nair35example.com,+91 9886176315,pune,24/11/2024,"36,027"
+asha Iyer,asha.Iyer14@example.com,09952780812,Pune,19/05/2026,53973.00
+  li Nair,li.Nair25@example.com,91-9501667327,HYDERABAD,13/04/2024,"Rs. 20,088.97"
+  Sana Khan, Sana.Khan10@example.com ,91-9839031237,HYDERABAD,2025-06-28, 79491.90 
+Ravi   Brown,Ravi.Brown1@example.com,+91 9986467675,pune,18/02/2026,"Rs. 40,076.88"
+MEERA   smith, MEERA.smith20@example.com ,+91 9097960702,New Delhi,2026-01-16,"45,606"
+  Sana Diaz,Sana.Diaz18 @ example.com,+91 9875277462,pune,18/08/2026,85822.08
+Ravi   smith,Ravi.smith33@example.com,+91 9866269816,pune,1-4-2025,38169.22
+Tom   Nair,Tom.Nair21 @ example.com,91-9856315055,Pune,2026-07-12,835.58
+Sana Rao,Sana.Rao10@example.com,91-9911114656,hyderabad ,17.01.2025,43389.92
+  li Rao,li.Rao39@example.com,9214704730,New Delhi,21/10/2026,44185.45
+  Priya Nair,Priya.Nair15 @ example.com,91-9539064917,Mumbai,22.09.2025,66735.91
+Priya Rao,PRIYA.RAO18@EXAMPLE.COM,09397281721,HYDERABAD,20/12/2024, 74040.19 
+Ravi   Iyer, Ravi.Iyer14@example.com ,+91 9513374207,Mumbai,18/12/2026,"Rs. 35,537.76"
+Ravi   Brown, Ravi.Brown6@example.com ,09013948778,Delhi,18-6-2024,"42,293"
+  Sana Brown,SANA.BROWN33EXAMPLE.COM,9072095964,Pune,28-1-2024, 52361.47 
+Carlos SHARMA,CARLOS.SHARMA27@EXAMPLE.COM,91-9045490824,hyderabad ,12/01/2024,"12,511"
+  Ravi Diaz,Ravi.Diaz24@example.com,+91 9676856395,Mumbai,2025-07-06,"66,592"
+  Ravi Diaz,Ravi.Diaz10 @ example.com,+91 9053416296,Mumbai,03.02.2026,"Rs. 47,995.71"
+  john Iyer,JOHN.IYER11@EXAMPLE.COM,91-9047486681,pune,9-6-2024, 21545.64 
+Priya   SHARMA,PRIYA.SHARMA23@EXAMPLE.COM,09008989723,Delhi,10/11/2024,12273.63
+  Carlos Iyer, Carlos.Iyer28@example.com ,09767132, mumbai,18/08/2025, 13809.76 
+john Diaz, john.Diaz30example.com ,9028444482,New Delhi,2026-05-26,"Rs. 78,668.64"
+  MEERA Nair,MEERA.Nair2@example.com,+91 9300367917,Pune,2025-06-02,"61,959"
+MEERA   smith,MEERA.smith24@example.com,+91 9432310659,Delhi,2026-09-02, 4464.04 
+Sana   smith,Sana.smith26 @ example.com,+91 9492515150,HYDERABAD,27-8-2025,54193.48
+  Carlos Diaz,Carlos.Diaz7 @ example.com,+91 9912496128,pune,3-6-2026, 84833.34 
+  MEERA Diaz,MEERA.Diaz31@example.com,9381562794,Delhi,4-6-2024, 24625.86 
+li   Diaz, li.Diaz39@example.com ,91-9307777244,New Delhi,2025-05-25,88904.99
+  Sana Iyer, Sana.Iyer20@example.com ,09980972609,Hyderabad,25-8-2024,"73,801"
+Tom Nair, Tom.Nair34@example.com ,09188781520,Delhi,05/11/2025,"Rs. 43,166.65"
+Ravi   SHARMA,Ravi.SHARMA36@example.com,91-9141787029, mumbai,13-9-2026, 22914.34 
+  Ravi Diaz,RAVI.DIAZ13@EXAMPLE.COM,91-9952139844,HYDERABAD,2026-01-09,"24,876"
+li Wei, li.Wei23@example.com ,09047821140,pune,2026-11-21,"Rs. 81,151.58"
+Fatima Khan,FATIMA.KHAN16@EXAMPLE.COM,09405217786,Delhi,2025-08-01,"29,327"
+  Fatima Diaz,Fatima.Diaz9@example.com,9354718638,New Delhi,2026-05-06,"49,433"
+  MEERA Diaz,MEERA.DIAZ1@EXAMPLE.COM,91-9914797,HYDERABAD,22/01/2025, 48993.66 
+Tom   Wei, Tom.Wei12@example.com ,91-9954007061,Delhi,2024-09-02,24394.09
+Tom   Ali,Tom.Ali0 @ example.com,91-9815716731,Delhi,26/02/2026, 74131.86 
+Ravi Rao,Ravi.Rao19 @ example.com,+91 9482536425,hyderabad ,05/05/2026,"Rs. 18,754.92"
+Priya   Diaz,PRIYA.DIAZ27@EXAMPLE.COM,9516481480,pune,20.09.2024,"Rs. 28,712.40"
+Sana Brown,Sana.Brown5 @ example.com,09542198488,Delhi,27/09/2025,"57,640"
+  Fatima Khan, Fatima.Khan10@example.com ,09871018078, mumbai,11.07.2024,"4,885"
+john   smith,john.smith38@example.com,9992066283,Delhi,2-3-2025,"61,603"
+asha SHARMA, asha.SHARMA0@example.com ,91-9662326253,HYDERABAD,02/08/2025,27454.24
+Sana   smith,Sana.smith26 @ example.com,+91 9492515150,HYDERABAD,27-8-2025,54193.48
+  Sana Brown,Sana.Brown30@example.com,91-9972658407,New Delhi,2025-03-07, 54719.56 
+Priya Iyer,Priya.Iyer24@example.com,9003682168,New Delhi,2026-12-22,"Rs. 26,753.98"
+Sana   Brown,Sana.Brown23 @ example.com,91-9182643279,HYDERABAD,2026-04-23,11731.89
+asha Ali,asha.Ali14 @ example.com,09375571667,Hyderabad,2024-05-16,8421.39
+  Ravi Wei,Ravi.Wei16 @ example.com,91-9958125331,New Delhi,19/11/2025,"Rs. 8,054.93"
+Carlos Nair,Carlos.Nair23@example.com,9992868567,HYDERABAD,09.09.2024,"73,378"
+MEERA Ali,MEERA.Ali34 @ example.com,91-9343433,Hyderabad,25-9-2024,"23,913"
+  Fatima Nair,Fatima.Nair0@example.com,+91 9453173584,HYDERABAD,2024-11-10,16588.20
+li   Brown, li.Brown34@example.com ,91-9211793764,HYDERABAD,27.10.2025,"49,465"
+Carlos   Rao,Carlos.Rao17 @ example.com,91-9790361955,Hyderabad,1-3-2026,"72,915"
+Priya Khan,Priya.Khan31 @ example.com,09701802367,HYDERABAD,25-6-2026,31696.27
+  Sana Rao,SANA.RAO1@EXAMPLE.COM,9810033907, mumbai,21.05.2025,59687.97
+Sana Khan, Sana.Khan18example.com ,09739467417, mumbai,2025-04-01, 3834.02 
+Priya   Rao,Priya.Rao12@example.com,09622469902,HYDERABAD,13-2-2026, 15797.21 
+Priya Rao,Priya.Rao37@example.com,+91 9250263742,Delhi,04.10.2024, 45347.71 
+MEERA Brown,MEERA.Brown15 @ example.com,09152785790,Delhi,08.11.2026,89787.19
+  Tom Iyer, Tom.Iyer14@example.com ,9660504966,Hyderabad,03.04.2024, 21962.75 
+  Carlos Brown, Carlos.Brown5@example.com ,09208515268, mumbai,02/08/2026, 13119.74 
+  Ravi Iyer,Ravi.Iyer12 @ example.com,09293988970,Mumbai,16/11/2025,"Rs. 63,326.23"
+Ravi   Nair,RAVI.NAIR6@EXAMPLE.COM,9361729272,HYDERABAD,1-10-2024,"Rs. 53,919.00"
+  Fatima SHARMA,Fatima.SHARMA30@example.com,+91 9385153416,Mumbai,11.05.2025,"20,102"
+  Tom Wei, Tom.Wei39@example.com ,91-9275717607,New Delhi,6-6-2024, 75169.91 
+john Nair,john.Nair39@example.com,91-9962963842, mumbai,2025-08-09,13837.03
+Priya   Diaz,PRIYA.DIAZ32@EXAMPLE.COM,9410055594,Mumbai,13/10/2025,"2,986"
+  Carlos Khan,Carlos.Khan12@example.com,9953227501,Pune,09.04.2025, 56390.87 
+li   SHARMA,li.SHARMA13 @ example.com,+91 9049049549,hyderabad ,01.05.2024,"Rs. 71,756.89"
+  Carlos SHARMA,CARLOS.SHARMA5@EXAMPLE.COM,9583025191,Pune,2024-12-25,"6,481"
+  MEERA SHARMA,MEERA.SHARMA7@example.com,91-9743008579, mumbai,2025-02-06,"78,447"
+Carlos Brown, Carlos.Brown25@example.com ,09517326047,HYDERABAD,24-2-2026, 5693.45 
+Sana   Khan,SANA.KHAN20@EXAMPLE.COM,9650295147,Mumbai,05/12/2025,"6,229"
+  MEERA SHARMA,MEERA.SHARMA1@EXAMPLE.COM,91-9816121191,pune,27/10/2026,2218.53
+  Carlos Brown,Carlos.Brown25@example.com,91-9135459302,Mumbai,19.12.2026,"Rs. 41,741.08"
+  Ravi Iyer, Ravi.Iyer6@example.com ,9989966356,Hyderabad,12-9-2025,"Rs. 75,957.27"
+  MEERA Nair,MEERA.Nair27 @ example.com,9145426317,pune,19-8-2024,32921.45
+Ravi   Wei,Ravi.Wei9 @ example.com,9521178502,pune,28.07.2024, 51638.11 
+Carlos Rao, Carlos.Rao11@example.com ,91-9554933,hyderabad ,2026-10-12,"27,790"
+Carlos Rao, Carlos.Rao11@example.com ,91-9554933,hyderabad ,2026-10-12,"27,790"
+john   Khan,john.Khan4 @ example.com,9999362,Delhi,2025-02-03,"5,422"
+  Carlos smith, Carlos.smith19@example.com ,+91 9489061748,Mumbai,2024-09-09, 29725.06 
+Priya   Wei,Priya.Wei18 @ example.com,91-9827946035, mumbai,12-9-2026,44376.67
+MEERA   smith, MEERA.smith20@example.com ,+91 9097960702,New Delhi,2026-01-16,"45,606"
+MEERA   Rao, MEERA.Rao14@example.com ,9869508,pune,4-5-2024,53215.04
+Priya   Iyer, Priya.Iyer4@example.com ,9326616630,hyderabad ,01/04/2024, 89626.05 
+asha   Nair,asha.Nair14@example.com,+91 9529466451,Pune,07/02/2025,33828.75
+  Sana SHARMA,Sana.SHARMA4@example.com,09453230284,New Delhi,12/06/2024, 2174.88 
+Tom Wei,Tom.Wei9@example.com,9180677268, mumbai,06/12/2024,"Rs. 51,067.62"
+Priya Nair, Priya.Nair18@example.com ,9123413423,Mumbai,17-2-2026,"Rs. 87,946.67"
+asha SHARMA,ASHA.SHARMA17@EXAMPLE.COM,+91 9568881148,Mumbai,03.09.2026,"26,599"
+Ravi   Wei, Ravi.Wei13@example.com ,91-9173763693,Hyderabad,2025-10-10,"26,507"
+Sana   smith,SANA.SMITH33@EXAMPLE.COM,+91 9795886667,Delhi,18/12/2026,"Rs. 77,527.98"
+  Sana Brown,Sana.Brown11 @ example.com,9405429382,Mumbai,2025-06-08,"18,026"
+Tom Rao, Tom.Rao17@example.com ,9302345881,Delhi,28.02.2025,51128.41
+john Iyer, john.Iyer16@example.com ,+91 9937528611,Pune,24-8-2024, 42286.09 
+  Carlos smith,Carlos.smith26@example.com,09955453366,Mumbai,2025-06-13,"Rs. 30,258.91"
+  john Wei,john.Wei34@example.com,9282609799,Hyderabad,06.01.2024,26952.98
+Fatima SHARMA,Fatima.SHARMA3 @ example.com,+91 9813792929,Delhi,20.01.2025,10964.48
+Carlos   smith,Carlos.smith6@example.com,91-9243933283,pune,4-2-2024,"21,609"
+  Carlos Nair,CARLOS.NAIR15@EXAMPLE.COM,9277306898,hyderabad ,28-11-2026,19354.03
+asha Brown,asha.Brown28 @ example.com,09160701253,New Delhi,17/05/2025,"29,247"
+  li Brown, li.Brown29example.com ,9190264326,hyderabad ,2026-03-17,82988.68
+Sana   Rao,SANA.RAO22@EXAMPLE.COM,09976874011,New Delhi,2-5-2025,62669.09
+MEERA Brown,MEERA.BROWN39@EXAMPLE.COM,09355222503, mumbai,2025-11-24,"33,634"
+asha   Wei, asha.Wei17@example.com ,09446619616, mumbai,16.02.2024,"37,229"
+  john Iyer,JOHN.IYER21@EXAMPLE.COM,09399525762,Mumbai,20.12.2025,"Rs. 69,334.13"
+  john SHARMA, john.SHARMA4@example.com ,09627925060,Mumbai,18-9-2025,"Rs. 53,629.03"
+  Ravi smith, Ravi.smith0@example.com ,91-9501452914,New Delhi,2024-11-03,7086.99
+  Tom Diaz,Tom.Diaz10@example.com,9843308943,Pune,06/10/2025, 61262.41 
+Ravi Rao,RAVI.RAO15@EXAMPLE.COM,+91 9526592910,Mumbai,23.06.2024,"Rs. 86,018.24"
+  Sana Brown,SANA.BROWN38@EXAMPLE.COM,09752689829,Mumbai,2026-05-01, 23644.34 
+john   Wei,john.Wei17@example.com,09035570283,HYDERABAD,10-12-2025,"78,289"
+Ravi   Rao, Ravi.Rao39@example.com ,9073109212,Mumbai,12/11/2026,"79,583"
+  Priya smith, Priya.smith3@example.com ,+91 9904052611, mumbai,26.04.2024,"Rs. 42,442.64"
+  Carlos SHARMA,Carlos.SHARMA37 @ example.com,91-9179674875,Mumbai,22.07.2024, 12583.91 
+  Carlos Nair, Carlos.Nair8@example.com ,91-9652413700,hyderabad ,15-4-2025, 31933.02 
+  Sana Ali,Sana.Ali7@example.com,09977924878,pune,10.10.2025,"Rs. 26,100.16"
+MEERA   Khan,MEERA.KHAN5EXAMPLE.COM,+91 9740954611,Delhi,2026-06-12, 11624.45 
+Priya Diaz,Priya.Diaz24 @ example.com,91-9427409999,Pune,19.10.2024,"67,468"
+Carlos   Ali,Carlos.Ali37 @ example.com,09639568299, mumbai,10/01/2024,49064.82
+MEERA Wei,MEERA.Wei5@example.com,+91 9546184715,pune,22.08.2026,58923.49
+  Priya Rao,Priya.Rao1 @ example.com,09970513253,New Delhi,08.08.2024,"36,343"
+  Carlos Iyer,Carlos.Iyer33@example.com,09218597316, mumbai,1-9-2026,12313.50
+  Carlos SHARMA,CARLOS.SHARMA38@EXAMPLE.COM,9984815141,New Delhi,27-11-2025,"Rs. 64,155.83"
+Carlos Iyer,CARLOS.IYER2@EXAMPLE.COM,9096984217,Delhi,26-9-2025, 31282.94 
+Priya Brown, Priya.Brown16@example.com ,+91 9047414506, mumbai,09.11.2026,"26,097"
+  Priya smith,Priya.smith30@example.com,+91 9468884540,pune,2024-09-17,41106.60
+asha Brown,asha.Brown28 @ example.com,09160701253,New Delhi,17/05/2025,"29,247"
+Carlos Ali,CARLOS.ALI7@EXAMPLE.COM,+91 9748212378,HYDERABAD,3-5-2025, 22565.95 
+Ravi Rao,Ravi.Rao38 @ example.com,9242094929,Delhi,2024-11-01, 79817.69 
+  asha Khan,asha.Khan32@example.com,+91 9027685185, mumbai,19.08.2026,2483.79
+Priya   Nair, Priya.Nair39@example.com ,+91 9555277819,Hyderabad,26-7-2024, 86209.25 
+john Nair, john.Nair21@example.com ,91-9416709810, mumbai,19/07/2025,72637.49
+  asha Ali,asha.Ali33  example.com,91-9869614177,Delhi,05/11/2026,"27,913"
+Fatima   Brown,Fatima.Brown8@example.com,+91 9039573016,pune,15.10.2025,"28,811"
+Tom Iyer,Tom.Iyer26@example.com,09404851810,hyderabad ,14.10.2026,52498.88
+  MEERA Brown,MEERA.BROWN35@EXAMPLE.COM,91-9472250034,hyderabad ,21/09/2025,"86,158"
+  Sana Iyer,Sana.Iyer18example.com,+91 9450705976,Hyderabad,25/05/2024,21538.96
+john Brown,JOHN.BROWN27@EXAMPLE.COM,09378599003, mumbai,2026-03-11,87891.87
+li   Wei,li.Wei12@example.com,9632146596,hyderabad ,12-9-2026, 21308.38 
+Sana   Iyer,Sana.Iyer20 @ example.com,91-9164494351,Hyderabad,2025-06-14,4651.23
+Tom Rao,Tom.Rao9@example.com,91-9637431187,Pune,2026-01-28,71749.13
+  john smith,JOHN.SMITH28@EXAMPLE.COM,9050230275,pune,4-10-2024,77958.46
+Sana Khan, Sana.Khan18example.com ,09739467417, mumbai,2025-04-01, 3834.02 
+Ravi   Khan,Ravi.Khan26@example.com,09108355126,Hyderabad,2024-08-20,"Rs. 37,069.61"
+  Carlos Nair,Carlos.Nair3@example.com,91-9193451450,HYDERABAD,2024-02-23,41951.60
+  Ravi SHARMA,RAVI.SHARMA28@EXAMPLE.COM,+91 9946119865, mumbai,10-4-2025,47207.96
+li   SHARMA, li.SHARMA13example.com ,+91 9080402717,Mumbai,02/07/2025, 44289.92 
+Tom   Diaz, Tom.Diaz26@example.com ,+91 9626321, mumbai,20-1-2024,"85,032"
+li SHARMA,li.SHARMA38@example.com,+91 9162635364,hyderabad ,2024-07-02, 82324.83 
+asha   Rao, asha.Rao32@example.com ,91-9648081969,Hyderabad,2025-04-22, 38632.71 
+  Ravi Iyer,Ravi.Iyer12 @ example.com,09293988970,Mumbai,16/11/2025,"Rs. 63,326.23"
+Priya Rao, Priya.Rao30@example.com ,+91 9067961,Delhi,2026-03-13,"Rs. 18,513.57"
+Tom Rao, Tom.Rao32@example.com ,9715265926,hyderabad ,25/07/2025,"Rs. 17,289.43"
+asha   Ali,ASHA.ALI24@EXAMPLE.COM,+91 9398076512,hyderabad ,15/11/2025,40161.08
+Carlos   Brown,Carlos.Brown13 @ example.com,09936396019,hyderabad ,2026-02-13, 65792.00 
+Tom SHARMA, Tom.SHARMA2@example.com ,91-9453840191,Delhi,01.11.2024,"Rs. 19,032.62"
+,,,,,
+  Carlos Nair, Carlos.Nair3@example.com ,9490092356,hyderabad ,12-11-2026, 31993.74 
+  li smith,li.smith3 @ example.com,9999668974,HYDERABAD,20-11-2024, 45894.90 
+Ravi   Wei,Ravi.Wei2@example.com,+91 9508418703,hyderabad ,09.04.2026, 36054.51 
+Tom   Diaz,TOM.DIAZ37@EXAMPLE.COM,+91 9608107632,Delhi,08.03.2025,31305.17
+  Tom Diaz,Tom.Diaz16 @ example.com,91-9405810758,HYDERABAD,07.02.2025,15726.09
+  john SHARMA,john.SHARMA16 @ example.com,9830506921,HYDERABAD,25/12/2026,89470.08
+Sana   smith,Sana.smith27@example.com,+91 9765173456,hyderabad ,2024-07-09,"Rs. 39,059.19"
+  Tom Brown,Tom.Brown22 @ example.com,9718069325, mumbai,24/07/2025,"Rs. 5,735.83"
+  Carlos Ali, Carlos.Ali19@example.com ,+91 9715291632,hyderabad ,01.12.2025,"Rs. 4,285.84"
+li Wei,li.Wei8@example.com,+91 9258634077,hyderabad ,19.03.2026,40889.04
+Fatima   Nair, Fatima.Nair22@example.com ,09166823601,Mumbai,12/02/2026,"45,350"
+  Tom smith,Tom.smith8@example.com,91-9528785926,Delhi,25-12-2026,"Rs. 70,496.58"
+  MEERA smith,MEERA.smith15@example.com,91-9150732133,hyderabad ,10-1-2025, 32087.34 
+  li Wei,li.Wei37 @ example.com,91-9780163727,New Delhi,2024-07-18,"65,175"
+john Wei,john.Wei6 @ example.com,9917039246,Pune,3-5-2024,"Rs. 34,014.17"
+  Tom Wei,Tom.Wei13 @ example.com,09412449955,hyderabad ,27/04/2024,88223.63
+  MEERA SHARMA,MEERA.SHARMA19 @ example.com,9717818009,New Delhi,03/03/2025,"Rs. 22,281.69"
+Carlos SHARMA,CARLOS.SHARMA27@EXAMPLE.COM,91-9045490824,hyderabad ,12/01/2024,"12,511"
+asha smith,asha.smith35 @ example.com,91-9298910513, mumbai,08/06/2025,80886.92
+li   Wei,LI.WEI12@EXAMPLE.COM,91-9667499467,Mumbai,18/07/2026,"Rs. 85,508.55"
+  li Rao,li.Rao19 @ example.com,91-9788206168,New Delhi,17/07/2026,"Rs. 60,718.67"
+  Tom Iyer,TOM.IYER17@EXAMPLE.COM,9104788765,Delhi,12.01.2024,17461.53
+  Ravi smith,Ravi.smith24 @ example.com,09178348978, mumbai,09.08.2025,"Rs. 25,794.89"
+Ravi Nair,Ravi.Nair18@example.com,+91 9898996814,hyderabad ,06.12.2026,68302.41
+  john Brown,JOHN.BROWN14@EXAMPLE.COM,91-9951540389,pune,2026-02-26,"40,465"
+Ravi   Brown, Ravi.Brown6@example.com ,09013948778,Delhi,18-6-2024,"42,293"
+Sana   Rao,SANA.RAO22@EXAMPLE.COM,09976874011,New Delhi,2-5-2025,62669.09
+  Sana Wei,Sana.Wei8 @ example.com,91-9920666094,Mumbai,2024-06-23,79546.50
+Ravi   Diaz,Ravi.Diaz5@example.com,+91 9770204870,New Delhi,27/07/2024,"17,702"
+li   Rao,li.Rao22 @ example.com,+91 9370189015,HYDERABAD,28-7-2024,37702.10
+Sana   Iyer,Sana.Iyer20 @ example.com,91-9164494351,Hyderabad,2025-06-14,4651.23
+  MEERA smith,MEERA.smith15@example.com,91-9150732133,hyderabad ,10-1-2025, 32087.34 
+Tom Brown,Tom.Brown19@example.com,91-9664377256,Hyderabad,2025-01-20,"Rs. 63,249.18"
+asha Ali,asha.Ali34 @ example.com,+91 9748062537,Delhi,2024-08-06,"Rs. 77,737.15"
+,,,,,
+Sana Iyer,Sana.Iyer11@example.com,+91 9881842592,New Delhi,12/04/2026,"74,802"
+Carlos Iyer,CARLOS.IYER21@EXAMPLE.COM,+91 9174283, mumbai,26-11-2026,"59,646"
+,,,,,
+  MEERA SHARMA,MEERA.SHARMA19 @ example.com,9717818009,New Delhi,03/03/2025,"Rs. 22,281.69"
+  MEERA Diaz,MEERA.DIAZ22@EXAMPLE.COM,+91 9668786294, mumbai,7-8-2026, 54646.55 
+  li Rao,li.Rao27 @ example.com,09059779309,Pune,18-6-2025,89311.28
+  Fatima Nair,Fatima.Nair38@example.com,9466202103,Delhi,1-9-2025,"Rs. 33,734.09"
+Ravi   Diaz,Ravi.Diaz5@example.com,+91 9770204870,New Delhi,27/07/2024,"17,702"
+li   smith, li.smith13@example.com ,9631072513,Pune,2025-01-15,"71,485"
+asha   smith, asha.smith23@example.com ,+91 9130313114, mumbai,23-10-2025,"Rs. 67,263.28"
+Carlos   Brown, Carlos.Brown29@example.com ,91-9648694584,Hyderabad,2024-05-24,69569.42
+Carlos   Nair,Carlos.Nair8@example.com,9156823267,New Delhi,20/12/2025,"Rs. 59,488.60"
+  Fatima Ali,Fatima.Ali31 @ example.com,9271277800,Hyderabad,10-4-2025,"30,599"
+Tom Khan, Tom.Khan21@example.com ,9838389923,HYDERABAD,07/04/2024,12227.11
+Carlos Rao,Carlos.Rao28@example.com,+91 9144458886,Delhi,22/01/2025,"Rs. 34,854.04"
+Fatima   Khan,FATIMA.KHAN34@EXAMPLE.COM,+91 9861705998,Delhi,22/12/2024,"Rs. 26,729.60"
+Fatima Rao, Fatima.Rao17@example.com ,91-9567407641,Pune,11/02/2026,"76,118"
+li   Iyer,li.Iyer8@example.com,09921527589,hyderabad ,12.12.2025,2109.07
+Priya   Rao,Priya.Rao10@example.com,9837172557, mumbai,16-9-2024, 29238.99 
+john   smith, john.smith29@example.com ,09338951239, mumbai,12/02/2026,"54,818"
+Tom Brown,Tom.Brown19@example.com,91-9664377256,Hyderabad,2025-01-20,"Rs. 63,249.18"
+Fatima Brown,Fatima.Brown2 @ example.com,09658173603,Hyderabad,26.09.2025,59248.28
+  Carlos Khan, Carlos.Khan16@example.com ,+91 9439189596, mumbai,2026-02-09, 20037.14 
+  Tom Wei, Tom.Wei39@example.com ,91-9275717607,New Delhi,6-6-2024, 75169.91 
+john Wei,john.Wei16 @ example.com,09975278937,HYDERABAD,8-1-2024,"Rs. 7,602.78"
+Carlos   smith,CARLOS.SMITH29@EXAMPLE.COM,+91 9670394431,pune,28-11-2026,88181.05
+john   Rao,JOHN.RAO20@EXAMPLE.COM,09837809928,Delhi,26.10.2025, 37669.39 
+li Brown,LI.BROWN24@EXAMPLE.COM,09799655531,hyderabad ,03.05.2025,"51,601"
+Tom   SHARMA,TOM.SHARMA35@EXAMPLE.COM,9659999437,Hyderabad,16.10.2024,"Rs. 69,980.04"
+Tom Iyer,Tom.Iyer1 @ example.com,09890477589,Pune,15/01/2025,"59,714"
+Tom Wei,Tom.Wei3@example.com,91-9668864477,New Delhi,17-12-2025, 58389.16 
+Carlos   Ali, Carlos.Ali5@example.com ,+91 9943623035,Mumbai,20-9-2024,"Rs. 50,280.84"
+Ravi Wei,RAVI.WEI15@EXAMPLE.COM,9128609641,New Delhi,18-9-2025, 50147.36 
+john   Iyer, john.Iyer35@example.com ,9705312400, mumbai,14/04/2026,"Rs. 8,861.57"
+  Fatima Nair,Fatima.Nair38@example.com,9466202103,Delhi,1-9-2025,"Rs. 33,734.09"
+,,,,,
+  li smith,li.smith37 @ example.com,09539296294,HYDERABAD,10-4-2026,"Rs. 87,648.43"
+Ravi   Wei, Ravi.Wei23@example.com ,09911634505,HYDERABAD,2-8-2024, 56298.23 
+  Sana SHARMA, Sana.SHARMA31@example.com ,09828944065,Mumbai,07/11/2026,"51,029"
+  Ravi smith,Ravi.smith36@example.com,+91 9420921591,Mumbai,21.12.2024,"7,540"
+Carlos   Iyer,Carlos.Iyer2@example.com,+91 9371470405,Pune,24/02/2025,"Rs. 84,803.10"
+MEERA   Rao,MEERA.Rao19@example.com,+91 9203059,HYDERABAD,06/07/2025,29070.71
+Fatima   smith,Fatima.smith0 @ example.com,9382974579, mumbai,24-4-2026, 71986.54 
+  Carlos SHARMA,CARLOS.SHARMA5@EXAMPLE.COM,9583025191,Pune,2024-12-25,"6,481"
+Tom   Diaz,TOM.DIAZ0@EXAMPLE.COM,9474673077,hyderabad ,2-9-2024,"54,704"
+Carlos Rao,Carlos.Rao26 @ example.com,91-9365328273,New Delhi,16.08.2025,"Rs. 77,672.66"
+  li Nair,LI.NAIR28@EXAMPLE.COM,09716548046,Delhi,2024-03-20,"Rs. 28,242.75"
+Sana SHARMA,Sana.SHARMA9@example.com,+91 9286574204,Pune,10/09/2026,"86,637"
+Carlos Nair,CARLOS.NAIR30@EXAMPLE.COM,91-9056095136,hyderabad ,04/12/2025,"Rs. 88,098.11"
